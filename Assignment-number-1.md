@@ -1,6 +1,6 @@
 Assignment number 1
 
-# MFES-Group1
+MFES-Group1
 MFES - Design by contract
 
 FIRST TASK:
@@ -23,10 +23,10 @@ RESPONSE SENSOR_A_get_result_scan_y(
       int id /* in */,
       SENSOR_A_get_result_y_t *params_p /* out */);	  
 
-#define RESPONSE int
-#define OK 0
-#define ERROR_SCAN_A 1
-#define ERROR_GET_SCAN_A 2
+`#define RESPONSE int`
+`#define OK 0`
+`#define ERROR_SCAN_A 1`
+`#define ERROR_GET_SCAN_A 2`
 
 SENSOR_request_scan_x_t:
 double from;
