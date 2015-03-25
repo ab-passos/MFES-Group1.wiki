@@ -50,10 +50,10 @@ INTERFACE:
 `double to;`<br>
 `double speed;`<br>
 
-`SENSOR_A_get_result_y_t:`
-`double value1;`
-`double value2;`
-`double value3;`
+`SENSOR_A_get_result_y_t:`<br>
+`double value1;`<br>
+`double value2;`<br>
+`double value3;`<br>
 
 REQUIREMENTS on SENSOR A:<br>
 -> Sensor A shall only handle 200 queued requests maximum;<br>
